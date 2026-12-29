@@ -16,7 +16,7 @@ Does using AI reduce task time, errors and cost compared with human work?
 | Column | Meaning |
 |---|---|
 | Task Type | Coding, Customer Support, Data Analysis, Design or Writing |
-| Industry | Education, Healthcare or Tech |
+| Industry | Education, Healthcare and Tech |
 | Year | 2024, 2025 and 2026 |
 | Human Time (hrs) / AI Time (hrs) | Hours taken for the task |
 | Human Errors / AI Errors | Number of errors made |
@@ -51,9 +51,9 @@ Time Saved %, Error Reduction %, Cost Savings and Total Tasks.
 - **Slicers:** filter by Industry, Task Type and Year.
 
 ## Dashboard
-AI_vs_Human_Dashboard.pbit - PowerBI dashboard file
-dasboard.pdf - image of dashboard
-AI_vs_Human_Pr0ductivity_100rows.xls - Dataset
+- AI_vs_Human_Dashboard.pbit - PowerBI dashboard file
+- dasboard.pdf - image of dashboard
+- AI_vs_Human_Pr0ductivity_100rows.xls - Dataset
 
 
 ## Conclusion
