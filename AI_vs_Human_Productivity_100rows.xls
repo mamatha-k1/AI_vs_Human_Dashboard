@@ -1,0 +1,101 @@
+Task Type,Industry,Year,AI Adoption Rate (%),Human Time (hrs),AI Time (hrs),Human Errors,AI Errors,Human Cost ($),AI Cost ($)
+Coding,Tech,2025,30,9,5,8,4,450,250
+Design,Education,2025,50,12,8,6,3,600,400
+Customer Support,Education,2026,40,13,7,8,4,650,350
+Customer Support,Healthcare,2024,30,14,7,9,3,700,350
+Coding,Tech,2024,30,15,10,8,4,750,500
+Writing,Healthcare,2024,50,8,4,9,4,400,200
+Data Analysis,Tech,2025,40,15,9,6,2,750,450
+Writing,Education,2024,50,15,8,8,4,750,400
+Data Analysis,Tech,2025,20,7,4,7,4,350,200
+Customer Support,Education,2025,20,12,7,3,1,600,350
+Design,Tech,2026,20,8,4,5,1,400,200
+Customer Support,Tech,2024,60,13,8,8,2,650,400
+Design,Healthcare,2025,60,11,6,9,3,550,300
+Data Analysis,Education,2026,60,13,8,9,4,650,400
+Customer Support,Healthcare,2025,30,11,5,7,2,550,250
+Writing,Education,2025,40,10,5,10,3,500,250
+Coding,Education,2025,40,10,5,4,1,500,250
+Writing,Healthcare,2024,40,7,4,7,2,350,200
+Design,Education,2025,50,12,6,5,1,600,300
+Coding,Healthcare,2026,50,8,5,6,3,400,250
+Customer Support,Education,2026,60,10,5,9,3,500,250
+Customer Support,Healthcare,2026,40,10,6,6,1,500,300
+Design,Healthcare,2026,30,14,8,4,1,700,400
+Data Analysis,Education,2024,20,11,6,9,3,550,300
+Customer Support,Healthcare,2024,30,15,9,8,3,750,450
+Writing,Tech,2026,40,7,4,4,2,350,200
+Design,Tech,2026,50,12,6,8,4,600,300
+Coding,Education,2026,40,15,9,6,3,750,450
+Data Analysis,Healthcare,2024,40,10,5,9,3,500,250
+Customer Support,Tech,2025,30,7,4,9,4,350,200
+Data Analysis,Healthcare,2024,20,12,8,10,3,600,400
+Data Analysis,Education,2024,50,7,3,7,3,350,150
+Coding,Healthcare,2026,30,14,7,5,1,700,350
+Writing,Tech,2024,50,9,6,7,2,450,300
+Coding,Healthcare,2024,60,14,8,10,3,700,400
+Customer Support,Healthcare,2025,30,11,5,6,2,550,250
+Data Analysis,Healthcare,2026,20,14,7,8,2,700,350
+Data Analysis,Healthcare,2024,50,7,4,4,2,350,200
+Data Analysis,Tech,2024,30,15,9,7,3,750,450
+Coding,Education,2024,60,9,5,8,3,450,250
+Data Analysis,Tech,2025,60,8,4,10,5,400,200
+Writing,Education,2026,40,14,7,7,2,700,350
+Design,Healthcare,2026,20,14,7,8,3,700,350
+Coding,Education,2026,30,10,6,7,3,500,300
+Writing,Tech,2024,20,10,6,7,3,500,300
+Coding,Education,2024,20,9,5,5,1,450,250
+Design,Tech,2025,20,15,7,5,2,750,350
+Coding,Tech,2025,40,11,5,6,2,550,250
+Coding,Tech,2026,50,9,6,8,3,450,300
+Customer Support,Tech,2024,60,15,8,6,3,750,400
+Writing,Education,2025,60,7,3,7,3,350,150
+Data Analysis,Tech,2026,60,11,5,6,2,550,250
+Data Analysis,Healthcare,2024,60,9,5,7,4,450,250
+Data Analysis,Education,2025,20,11,7,3,1,550,350
+Writing,Healthcare,2024,40,14,8,9,3,700,400
+Coding,Education,2024,40,13,7,3,1,650,350
+Data Analysis,Education,2025,50,9,6,4,1,450,300
+Coding,Education,2024,60,12,7,4,1,600,350
+Coding,Education,2025,60,13,7,10,4,650,350
+Design,Education,2025,60,11,6,8,4,550,300
+Coding,Tech,2024,30,14,8,9,4,700,400
+Customer Support,Healthcare,2026,30,14,9,7,3,700,450
+Writing,Education,2025,40,8,4,10,4,400,200
+Coding,Education,2024,60,7,3,10,3,350,150
+Writing,Tech,2026,20,14,9,7,3,700,450
+Customer Support,Education,2025,40,11,7,3,1,550,350
+Design,Tech,2024,60,7,3,7,3,350,150
+Writing,Education,2025,30,12,6,4,2,600,300
+Customer Support,Education,2025,30,8,5,8,4,400,250
+Coding,Education,2025,20,11,5,9,3,550,250
+Data Analysis,Education,2025,40,9,4,9,2,450,200
+Coding,Healthcare,2025,20,7,4,10,4,350,200
+Coding,Tech,2025,20,13,7,7,2,650,350
+Customer Support,Healthcare,2024,60,7,4,6,2,350,200
+Data Analysis,Tech,2024,20,12,7,4,1,600,350
+Data Analysis,Education,2025,20,8,4,7,4,400,200
+Design,Education,2025,60,11,5,9,2,550,250
+Writing,Education,2025,50,11,5,9,4,550,250
+Data Analysis,Education,2026,60,12,6,10,4,600,300
+Data Analysis,Education,2025,30,7,4,9,5,350,200
+Customer Support,Healthcare,2025,60,7,3,3,1,350,150
+Design,Education,2026,40,8,5,8,2,400,250
+Writing,Education,2025,40,10,6,8,3,500,300
+Writing,Healthcare,2026,40,7,3,4,2,350,150
+Customer Support,Tech,2025,20,13,7,8,3,650,350
+Design,Tech,2024,40,14,9,4,1,700,450
+Customer Support,Education,2024,60,14,7,8,3,700,350
+Writing,Healthcare,2024,30,9,5,9,5,450,250
+Design,Education,2026,60,9,5,5,1,450,250
+Writing,Tech,2026,60,13,8,6,2,650,400
+Design,Education,2025,20,7,3,7,2,350,150
+Data Analysis,Healthcare,2026,50,9,5,3,1,450,250
+Coding,Healthcare,2024,50,15,8,5,1,750,400
+Design,Healthcare,2025,40,12,6,5,2,600,300
+Writing,Healthcare,2024,50,14,9,7,3,700,450
+Design,Tech,2024,50,15,8,3,1,750,400
+Data Analysis,Healthcare,2026,60,15,10,8,4,750,500
+Customer Support,Tech,2026,60,8,4,4,2,400,200
+Data Analysis,Tech,2025,40,8,4,8,3,400,200
+Data Analysis,Tech,2024,40,10,6,7,3,500,300
