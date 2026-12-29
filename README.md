@@ -52,7 +52,7 @@ Time Saved %, Error Reduction %, Cost Savings and Total Tasks.
 
 ## Dashboard
 - AI_vs_Human_Dashboard.pbit - PowerBI dashboard file
-- dasboard.pdf - image of dashboard
+- dashboard.pdf - image of dashboard
 - AI_vs_Human_Pr0ductivity_100rows.xls - Dataset
 
 
