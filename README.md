@@ -17,7 +17,7 @@ Does using AI reduce task time, errors and cost compared with human work?
 |---|---|
 | Task Type | Coding, Customer Support, Data Analysis, Design or Writing |
 | Industry | Education, Healthcare or Tech |
-| Year | 2024, 2025 or 2026 |
+| Year | 2024, 2025 and 2026 |
 | Human Time (hrs) / AI Time (hrs) | Hours taken for the task |
 | Human Errors / AI Errors | Number of errors made |
 | Human Cost ($) / AI Cost ($) | Cost of the task |
